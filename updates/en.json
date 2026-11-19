@@ -1,7 +1,20 @@
 {
-  "currentVersion": "1.0.20",
+  "currentVersion": "1.0.21",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.21",
+      "message": [
+        "Updated home page channel hide button size.",
+        "Fixed lag when opening the settings modal.",
+        "Adjusted extension button size and added animation.",
+        "Fixed an issue with channel hiding.",
+        "Fixed sidebar channel background not working.",
+        "Fixed left sidebar preview window not opening in stream preview.",
+        "Added a description under stream preview.",
+        "Fixed occasional modal not opening on the dashboard."
+      ]
+    },
     {
       "version": "1.0.20",
       "message": [

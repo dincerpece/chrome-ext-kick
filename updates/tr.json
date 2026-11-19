@@ -1,7 +1,20 @@
 {
-  "currentVersion": "1.0.20",
+  "currentVersion": "1.0.21",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.21",
+      "message": [
+        "Ana sayfa kanal gizleme butonu boyutu güncellendi.",
+        "Ayarlar modalının donma/takılma sorunu giderildi.",
+        "Uygulama butonunun boyutu ayarlandı ve animasyon eklendi.",
+        "Kanal gizlemelerindeki sorun giderildi.",
+        "Kenar çubuğu (sidebar) kanal arka planının çalışmama sorunu giderildi.",
+        "Yayın ön izlemesinde, sol kenar çubuğundaki (sidebar) ön izleme penceresinin açılmama sorunu giderildi.",
+        "Yayın ön izleme altına bir açıklama eklendi.",
+        "Dashboard'da bazen modal açılmama sorunu giderildi."
+      ]
+    },
     {
       "version": "1.0.20",
       "message": [
