@@ -1,7 +1,13 @@
 {
-  "currentVersion": "1.0.21",
+  "currentVersion": "1.0.22",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.22",
+      "message": [
+        "Kick sınıf değişikliği sonrası bozulan yayın ön izlemesi düzeltildi."
+      ]
+    },
     {
       "version": "1.0.21",
       "message": [
