@@ -1,7 +1,15 @@
 {
-  "currentVersion": "1.0.22",
+  "currentVersion": "1.0.23",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.23",
+      "message": [
+        "Made raid cancellation more reliable.",
+        "Fixed ad-blocking issues.",
+        "Added gifted Kicks badge to user cards."
+      ]
+    },
     {
       "version": "1.0.22",
       "message": [
