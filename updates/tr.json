@@ -12,12 +12,12 @@
           "title": "Takip Edilen Kanallar Filtresi",
           "summary": "Sol menüdeki takip edilen kanalları kanal adı, slug veya kategoriye göre anında arayın.",
           "description": "Takip Edilen Kanallar bölümüne yerleşik arama kutusu eklendi ve varsayılan olarak aktif edildi. Tüm takip ettiğiniz kanallar arka planda yüklenir; canlı kanallar her zaman üstte kalacak şekilde isim, slug veya kategoriye göre anlık filtreleme yapabilirsiniz.",
-          "media": "https://dincerpece.github.io/chrome-ext-kick/img/sidebar-following-filter/following-filter.webp"
+          "media": "https://dincerpece.github.io/chrome-ext-kick/videos/sidebar-following-filter/following-filter.mp4"
         },
         {
           "id": "local-chat-archive",
           "icon": "database",
-          "title": "Yerel Sohbet Arşivi (IndexedDB)",
+          "title": "Yerel Sohbet Arşivi",
           "summary": "Mod olmadığınız kanallarda bile kullanıcıların bu yayındaki mesajlarını ve yanıtlarını görün.",
           "description": "Sohbet mesajları artık tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar, aktif oturum boyunca korunarak) saklanıyor. Sayfa yenilense bile son 1 saat içindeki oturum kayıtlarınız kaybolmaz ve mod yetkiniz olmayan kanallarda da kullanıcı kartında mesaj geçmişini görebilirsiniz."
         },

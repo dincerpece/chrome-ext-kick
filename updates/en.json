@@ -12,12 +12,12 @@
           "title": "Followed Channels Filter",
           "summary": "Instantly search your followed channels in the sidebar by name, slug, or category.",
           "description": "A built-in search bar has been added to the Followed Channels sidebar section and is enabled by default. All your followed channels load seamlessly in the background so you can filter instantly by name, slug, or category while keeping live channels on top.",
-          "media": "https://dincerpece.github.io/chrome-ext-kick/img/sidebar-following-filter/following-filter.webp"
+          "media": "https://dincerpece.github.io/chrome-ext-kick/videos/sidebar-following-filter/following-filter.mp4"
         },
         {
           "id": "local-chat-archive",
           "icon": "database",
-          "title": "Local Chat Archive (IndexedDB)",
+          "title": "Local Chat Archive",
           "summary": "View users' current-stream messages and replies even in channels where you are not a moderator.",
           "description": "Chat messages are now stored in your browser's local database (up to 100,000 messages per channel, preserved throughout active sessions). Even after refreshing the page, your recent session logs stay intact and user cards can display message history without moderator permissions."
         },
