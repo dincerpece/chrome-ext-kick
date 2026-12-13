@@ -13,23 +13,17 @@
           "summary": "Instantly search your followed channels in the sidebar by name, slug, or category.",
           "description": "A built-in search bar has been added to the Followed Channels sidebar section and is enabled by default. All your followed channels load seamlessly in the background so you can filter instantly by name, slug, or category while keeping live channels on top.",
           "media": "https://dincerpece.github.io/chrome-ext-kick/videos/sidebar-following-filter/following-filter.mp4"
-        },
-        {
-          "id": "local-chat-archive",
-          "icon": "database",
-          "title": "Local Chat Archive",
-          "summary": "View users' current-stream messages and replies even in channels where you are not a moderator.",
-          "description": "Chat messages are now stored in your browser's local database (up to 100,000 messages per channel, preserved throughout active sessions). Even after refreshing the page, your recent session logs stay intact and user cards can display message history without moderator permissions."
-        },
-        {
-          "id": "fast-stream-preview",
-          "icon": "tv",
-          "title": "Faster Stream Preview & Audio Toggle",
-          "summary": "Direct HLS playback for instant previews, live stream uptime badge, and preview audio control.",
-          "description": "Stream preview has been upgraded from a heavy iframe to a lightweight direct HLS player. Kick's live thumbnail appears immediately and live video starts quickly. A live stream duration badge now appears beside the title, and you can toggle preview sound in settings (enabled by default)."
         }
       ],
       "improvements": [
+        {
+          "title": "Local Chat Archive",
+          "detail": "Chat messages are now stored in your browser's local database (up to 100,000 messages per channel, preserved throughout active sessions), letting you view users' current-stream message history even in channels where you are not a moderator."
+        },
+        {
+          "title": "Faster Stream Preview & Audio Toggle",
+          "detail": "Stream preview has been upgraded to a lightweight direct HLS player for much faster loading, with a live stream duration badge and a setting to toggle preview audio (enabled by default)."
+        },
         {
           "title": "Memory & Performance Optimizations",
           "detail": "Resolved memory leaks and unnecessary re-renders that caused high RAM usage during long streams."

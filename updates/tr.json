@@ -13,23 +13,17 @@
           "summary": "Sol menüdeki takip edilen kanalları kanal adı, slug veya kategoriye göre anında arayın.",
           "description": "Takip Edilen Kanallar bölümüne yerleşik arama kutusu eklendi ve varsayılan olarak aktif edildi. Tüm takip ettiğiniz kanallar arka planda yüklenir; canlı kanallar her zaman üstte kalacak şekilde isim, slug veya kategoriye göre anlık filtreleme yapabilirsiniz.",
           "media": "https://dincerpece.github.io/chrome-ext-kick/videos/sidebar-following-filter/following-filter.mp4"
-        },
-        {
-          "id": "local-chat-archive",
-          "icon": "database",
-          "title": "Yerel Sohbet Arşivi",
-          "summary": "Mod olmadığınız kanallarda bile kullanıcıların bu yayındaki mesajlarını ve yanıtlarını görün.",
-          "description": "Sohbet mesajları artık tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar, aktif oturum boyunca korunarak) saklanıyor. Sayfa yenilense bile son 1 saat içindeki oturum kayıtlarınız kaybolmaz ve mod yetkiniz olmayan kanallarda da kullanıcı kartında mesaj geçmişini görebilirsiniz."
-        },
-        {
-          "id": "fast-stream-preview",
-          "icon": "tv",
-          "title": "Hızlandırılmış Yayın Ön İzleme ve Ses Kontrolü",
-          "summary": "Doğrudan HLS oynatıcı ile anlık açılış, canlı yayın süresi rozeti ve ön izleme sesi ayarı.",
-          "description": "Yayın ön izleme ağır iframe yapısından çıkarılıp doğrudan hafif HLS oynatıcıya geçirildi. Kick'in güncel kapak resmi anında görünür, canlı yayın saniyeler içinde başlar. Başlık yanında canlı yayın süresi gösterilir ve ayarlardan ön izleme sesini açıp kapatabilirsiniz (varsayılan açık)."
         }
       ],
       "improvements": [
+        {
+          "title": "Yerel Sohbet Arşivi",
+          "detail": "Sohbet mesajları artık tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar, aktif oturum boyunca korunarak) saklanıyor; mod olmadığınız kanallarda bile kullanıcıların bu yayındaki mesaj geçmişini görebilirsiniz."
+        },
+        {
+          "title": "Hızlandırılmış Yayın Ön İzleme ve Ses Kontrolü",
+          "detail": "Yayın ön izleme doğrudan hafif HLS oynatıcıya geçirilerek çok daha hızlı hale getirildi; canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır)."
+        },
         {
           "title": "Bellek ve Performans Optimizasyonu",
           "detail": "Uzun yayınlarda yüksek RAM kullanımına yol açan bellek sızıntıları ve gereksiz render'lar giderildi."
