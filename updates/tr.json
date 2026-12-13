@@ -1,7 +1,70 @@
 {
-  "currentVersion": "1.0.23",
+  "currentVersion": "1.0.24",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.24",
+      "intro": "Kick Tools with dp v1.0.24 ile çok daha hızlı yayın ön izleme, takip edilen kanallarda anlık arama, yerel mesaj arşivi ve kapsamlı performans iyileştirmeleri geldi:",
+      "highlights": [
+        {
+          "id": "following-filter",
+          "icon": "search",
+          "title": "Takip Edilen Kanallar Filtresi",
+          "summary": "Sol menüdeki takip edilen kanalları kanal adı, slug veya kategoriye göre anında arayın.",
+          "description": "Takip Edilen Kanallar bölümüne yerleşik arama kutusu eklendi ve varsayılan olarak aktif edildi. Tüm takip ettiğiniz kanallar arka planda yüklenir; canlı kanallar her zaman üstte kalacak şekilde isim, slug veya kategoriye göre anlık filtreleme yapabilirsiniz.",
+          "media": "https://dincerpece.github.io/chrome-ext-kick/img/sidebar-following-filter/following-filter.webp"
+        },
+        {
+          "id": "local-chat-archive",
+          "icon": "database",
+          "title": "Yerel Sohbet Arşivi (IndexedDB)",
+          "summary": "Mod olmadığınız kanallarda bile kullanıcıların bu yayındaki mesajlarını ve yanıtlarını görün.",
+          "description": "Sohbet mesajları artık tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar, aktif oturum boyunca korunarak) saklanıyor. Sayfa yenilense bile son 1 saat içindeki oturum kayıtlarınız kaybolmaz ve mod yetkiniz olmayan kanallarda da kullanıcı kartında mesaj geçmişini görebilirsiniz."
+        },
+        {
+          "id": "fast-stream-preview",
+          "icon": "tv",
+          "title": "Hızlandırılmış Yayın Ön İzleme ve Ses Kontrolü",
+          "summary": "Doğrudan HLS oynatıcı ile anlık açılış, canlı yayın süresi rozeti ve ön izleme sesi ayarı.",
+          "description": "Yayın ön izleme ağır iframe yapısından çıkarılıp doğrudan hafif HLS oynatıcıya geçirildi. Kick'in güncel kapak resmi anında görünür, canlı yayın saniyeler içinde başlar. Başlık yanında canlı yayın süresi gösterilir ve ayarlardan ön izleme sesini açıp kapatabilirsiniz (varsayılan açık)."
+        }
+      ],
+      "improvements": [
+        {
+          "title": "Bellek ve Performans Optimizasyonu",
+          "detail": "Uzun yayınlarda yüksek RAM kullanımına yol açan bellek sızıntıları ve gereksiz render'lar giderildi."
+        },
+        {
+          "title": "Güvenlik İyileştirmeleri",
+          "detail": "Kritik noktalardaki eklenti izinleri daraltılarak güvenlik seviyesi artırıldı."
+        },
+        {
+          "title": "Kullanıcı Kartı & Aksiyon Paneli Düzenlemeleri",
+          "detail": "Kart açılırken oluşan boyut kayması giderildi, aksiyon paneline gölge ve kenarlık eklendi, yanıt mesajları daha sade ve okunabilir hale getirildi."
+        },
+        {
+          "title": "Rol Vurguları Yanıtlarda da Aktif",
+          "detail": "Sohbetteki rol vurguları artık yanıt verilen (reply) mesajlarda da sorunsuz çalışıyor."
+        },
+        {
+          "title": "Arayüz Düzeltmeleri",
+          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması ve izleyici istatistikleri tooltip katman sorunu düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi."
+        }
+      ],
+      "message": [
+        "Takip edilen kanallar filtresi artık aktif! Ve varsayılan olarak açıktır. Takip ettiğiniz kanalları kanal adı, slug veya kategoriye göre anında bulabilirsiniz.",
+        "Sohbet mesajları artık yerel veritabanında (son 1 saat / 100.000 mesaja kadar) saklanıyor; mod olmadığınız kanallarda da kullanıcıların bu yayındaki mesaj geçmişini görebiliyorsunuz.",
+        "Yayın ön izleme hızlandırıldı; canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır).",
+        "Kullanıcı kartı açılırken mesajlar yüklenene kadar oluşan pencere kayması (boyut değişimi) düzeltildi.",
+        "Moderasyon aksiyon panelinin dış çerçevesine belli olması için gölge (shadow) ve kenarlık eklendi.",
+        "Mesaj geçmişlerinde kaydırma (scroll) çuğubunun içeriğin üzerine gelmesi düzeltildi.",
+        "Yayın ön izleme, Moderasyon günlükleri ve Emote izleme başlıkları kaldırıldı.",
+        "İzleyici istatistiklerinde tooltip'in önde görünmesi sağlandı.",
+        "Güvenlik için bazı kritik yerlerin izinleri daraltıldı.",
+        "Fazla bellek kullanımına yol açan hatalar giderildi.",
+        "Rol vurguları verilen cevaplarda da artık çalışıyor."
+      ]
+    },
     {
       "version": "1.0.23",
       "message": [

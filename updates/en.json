@@ -1,7 +1,70 @@
 {
-  "currentVersion": "1.0.23",
+  "currentVersion": "1.0.24",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.24",
+      "intro": "Kick Tools with dp v1.0.24 brings much faster stream previews, instant followed-channel search, a local chat archive, and major performance improvements:",
+      "highlights": [
+        {
+          "id": "following-filter",
+          "icon": "search",
+          "title": "Followed Channels Filter",
+          "summary": "Instantly search your followed channels in the sidebar by name, slug, or category.",
+          "description": "A built-in search bar has been added to the Followed Channels sidebar section and is enabled by default. All your followed channels load seamlessly in the background so you can filter instantly by name, slug, or category while keeping live channels on top.",
+          "media": "https://dincerpece.github.io/chrome-ext-kick/img/sidebar-following-filter/following-filter.webp"
+        },
+        {
+          "id": "local-chat-archive",
+          "icon": "database",
+          "title": "Local Chat Archive (IndexedDB)",
+          "summary": "View users' current-stream messages and replies even in channels where you are not a moderator.",
+          "description": "Chat messages are now stored in your browser's local database (up to 100,000 messages per channel, preserved throughout active sessions). Even after refreshing the page, your recent session logs stay intact and user cards can display message history without moderator permissions."
+        },
+        {
+          "id": "fast-stream-preview",
+          "icon": "tv",
+          "title": "Faster Stream Preview & Audio Toggle",
+          "summary": "Direct HLS playback for instant previews, live stream uptime badge, and preview audio control.",
+          "description": "Stream preview has been upgraded from a heavy iframe to a lightweight direct HLS player. Kick's live thumbnail appears immediately and live video starts quickly. A live stream duration badge now appears beside the title, and you can toggle preview sound in settings (enabled by default)."
+        }
+      ],
+      "improvements": [
+        {
+          "title": "Memory & Performance Optimizations",
+          "detail": "Resolved memory leaks and unnecessary re-renders that caused high RAM usage during long streams."
+        },
+        {
+          "title": "Security Hardening",
+          "detail": "Narrowed permissions in critical areas for stronger extension security."
+        },
+        {
+          "title": "User Card & Action Panel Polish",
+          "detail": "Fixed modal size jumps while loading messages, added a shadow and border to the moderation action panel, and simplified reply message styling."
+        },
+        {
+          "title": "Role Highlights on Replies",
+          "detail": "Chat role highlights now work reliably on replied messages as well."
+        },
+        {
+          "title": "UI Fixes",
+          "detail": "Fixed scrollbar overlap in message histories and tooltip layering in viewer stats; simplified headers for Stream Preview, Moderation Logs, and Emote Preview."
+        }
+      ],
+      "message": [
+        "Followed channels filter is now active! It is enabled by default. You can instantly find your followed channels by channel name, slug, or category.",
+        "Chat messages are now stored in the local database (last 1 hour / up to 100,000 messages); you can now view users' message history from the current stream even in channels where you are not a moderator.",
+        "Stream preview has been sped up; a live stream duration indicator and a setting to toggle preview audio have been added (audio is enabled by default).",
+        "Fixed window shifting (size jump) that occurred while messages were loading when opening a user card.",
+        "Added a shadow and border to the outer frame of the moderation action panel for better visibility.",
+        "Fixed the scrollbar overlapping message content in message histories.",
+        "Removed the titles for Stream Preview, Moderation Logs, and Emote Preview.",
+        "Fixed the tooltip appearing behind elements in viewer stats.",
+        "Restricted permissions in certain critical areas for improved security.",
+        "Fixed bugs causing excessive memory usage.",
+        "Role highlights now also work on replied messages."
+      ]
+    },
     {
       "version": "1.0.23",
       "message": [
