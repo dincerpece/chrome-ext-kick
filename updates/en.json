@@ -1,13 +1,7 @@
 {
-  "currentVersion": "1.0.25",
+  "currentVersion": "1.0.24",
   "forceUpdate": false,
   "history": [
-    {
-      "version": "1.0.25",
-      "message": [
-        "test"
-      ]
-    },
     {
       "version": "1.0.24",
       "intro": "Kick Tools with dp v1.0.24 brings much faster stream previews, instant followed-channel search, a local chat archive, and major performance improvements:",
